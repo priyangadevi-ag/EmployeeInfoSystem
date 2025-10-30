@@ -1,0 +1,33 @@
+-- Create the database
+CREATE DATABASE employee;
+USE employee;
+
+-- Create login table
+CREATE TABLE login (
+    login_id VARCHAR(50) PRIMARY KEY,
+    password VARCHAR(50)
+);
+
+-- Create form table
+CREATE TABLE form (
+    entry_id INT PRIMARY KEY,
+    name VARCHAR(100),
+    phone VARCHAR(15),
+    email VARCHAR(100),
+    anniversary VARCHAR(20),
+    birthday VARCHAR(20),
+    reminder_date VARCHAR(20),
+    reminder_text VARCHAR(255),
+    street VARCHAR(100),
+    city VARCHAR(50),
+    state VARCHAR(50),
+    country VARCHAR(50),
+    pincode VARCHAR(10)
+);
+
+-- Insert admin login credentials
+INSERT INTO login (login_id, password) VALUES
+('admin01', '001001'),
+('admin02', '002002'),
+('admin03', '003003'),
+('admin04', '004004');
